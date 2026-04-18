@@ -1,6 +1,5 @@
 import { test, expect } from "@playwright/test";
 
-
 test("vtech", async ({ page }) => {
   await page.goto("https://vinothqaacademy.com/demo-site/");
 
